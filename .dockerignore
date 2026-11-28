@@ -1,0 +1,21 @@
+# Git
+.git
+.gitignore
+
+# Python virtual environments
+.venv
+venv
+env
+__pycache__/
+*.pyc
+
+# Docker
+dockerfile
+.dockerignore
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
